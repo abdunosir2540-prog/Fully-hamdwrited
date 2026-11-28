@@ -1,0 +1,35 @@
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    cursor: url(img/target.png)16 16, crosshair;
+    background: url(img/bgg.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+   width: 100%;
+}
+.table{
+width: 90%;
+display: flex;
+justify-content: space-around;
+height: 150px;
+align-items: flex-end;   
+}
+    .table_drink{
+        width: 70px;
+        height: 125px;
+        background:url(img/images.jpg)center bottom/90px no-repeat;
+        transition: 0.5s;
+        transform-origin: 50% bottom;
+    }
+    .active{
+        transform: rotateX(90deg);
+        
+    }
